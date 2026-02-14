@@ -1,236 +1,158 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Freeman Curriculum Vitae
-% XeLaTeX Template
-% Version 3.0 (September 3, 2021)
-%
-% This template originates from:
-% https://www.LaTeXTemplates.com
-%
-% Authors:
-% Vel (vel@LaTeXTemplates.com)
-% Alessandro Plasmati
-%
-% License:
-% CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
-%
-%!TEX program = xelatex
-% NOTE: this template must be compiled with XeLaTeX rather than PDFLaTeX
-% due to the custom fonts used. The line above should ensure this happens
-% automatically, but if it doesn't, your LaTeX editor should have a simple toggle
-% to switch to using XeLaTeX.
-%
+% For Clemens Fiedler, Ph.D.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-%----------------------------------------------------------------------------------------
-%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
-%----------------------------------------------------------------------------------------
+\documentclass[11pt]{FreemanCV}
 
-\documentclass[
-	11pt, % Default font size, can be between 8pt and 12pt
-]{FreemanCV}
+\usepackage{enumitem}
+% Custom list settings for a tighter, cleaner look
+\setlist[itemize]{noitemsep, topsep=0pt, partopsep=0pt, parsep=0pt, leftmargin=1.2em}
 
-  \usepackage{enumitem}
-    \setlist{noitemsep}
-
-\columnratio{0.55, 0.45} % Widths of the two columns, specified here as a ratio summing to 1 to correspond to percentages; adjust as needed for your content
-
-% Headers and footers can be added with the following commands: \lhead{}, \rhead{}, \lfoot{} and \rfoot{}
-% Example right footer:
-%\rfoot{\textcolor{headings}{\sffamily Last update: \today. Typeset with Xe\LaTeX}}
-
-%----------------------------------------------------------------------------------------
+\columnratio{0.55, 0.45}
 
 \begin{document}
-\begin{paracol}{2} % Begin two-column mode
+\begin{paracol}{2}
 
 %----------------------------------------------------------------------------------------
-%	YOUR NAME AND CURRICULUM VITAE TITLE
+%	NAME & TITLE
 %----------------------------------------------------------------------------------------
 
-\parbox[][0.11\textheight][c]{\linewidth}{ % Box to hold your name and CV title; change the fixed height as needed to match the colored box to the right
-	\centering % Horizontally center text
-	{\sffamily\Huge Clemens Fiedler, Ph.D.} % Your name
-	\medskip % Vertical whitespace
-	{\Huge\textcolor{headings}{Curriculum Vitae}}
-	\vfill % Push content to the top of the box
+\parbox[][0.11\textheight][c]{\linewidth}{
+	\centering
+	{\sffamily\Huge Clemens Fiedler, Ph.D.}
+	\medskip
+	{\Huge\textcolor{headings}{Principal Applied Scientist}}
+	\vfill
 }
+
+%----------------------------------------------------------------------------------------
+%	WORK EXPERIENCE
+%----------------------------------------------------------------------------------------
 
 \section{Work Experience}
 
-% Each job is added with a \jobentry command. Below is an empty one to use as a template:
-
-%\jobentry
-%	{} % Duration
-%	{} % FT/PT (full time or part time)
-%	{} % Employer
-%	{} % Job title
-%	{} % Description
-
-% All 5 parameters must be supplied but any can be empty if you don't need them
-
-%------------------------------------------------
 \jobentry
-	{Current, from Jan 2026} % Duration
-	{} % FT/PT (full time or part time)
-	{Zalando SE} % Employer
-	{Principal Applied Scientist} % Job title
-	{\vspace{-2em} \begin{itemize}[noitemsep]
-  \item Defining the technical direction and roadmap for the opportunity cost model and the experimentation framework at Lounge by Zalando.
-  \item Driving adoption of opportunity cost as a universal KPI across Lounge, working with Product Managers to translate the model into actionable decision-making tools.
-  \item Consulting on cross-domain problems as part of Zalando's Principal Applied Science community.
-  \item Guiding and mentoring multiple Senior Applied Scientists in the Econometrics, Forecasting, and Optimization domain.
-\end{itemize}
- }
-\jobentry
-	{Dec 2025, from Jul 2023} % Duration
-	{} % FT/PT (full time or part time)
-	{Zalando SE} % Employer
-	{Senior Applied Scientist} % Job title
-	{\vspace{-2em} \begin{itemize}[noitemsep]
-  \item Developed an opportunity cost model from scratch and led its implementation and refinement. Now used by the pricing algorithm and being adopted as a universal KPI.
-  \item Mentored applied scientists and analysts and supported the Pricing Algorithm team with economic insights.
-  \item Built and maintained a Python toolbox used by the Lounge by Zalando economics team.
-\end{itemize}
- }
-\medskip
- \jobentry
-	{Jul 2023, from Sep 2021} % Duration
-	{} % FT/PT (full time or part time)
-	{Zalando SE} % Employer
-	{Applied Scientist} % Job title
-	{\vspace{-2em} \begin{itemize}[noitemsep]
-  \item Developed a macroeconomic forecasting model used as a counterpoint to incumbent forecasts and provided macroeconomic outlooks for the biannual strategic planning rounds.
-  \item Estimated the effect of cancellations on customers using propensity score matching.
-\end{itemize}
- }
+	{Jan 2026 -- Present}
+	{}
+	{Zalando SE (Lounge)}
+	{Principal Applied Scientist}
+	{
+	\begin{itemize}
+        \item Defining the technical roadmap for opportunity cost modeling and the experimentation framework.
+        \item Driving the adoption of opportunity cost as a universal KPI, collaborating with Product Leaders to translate theory into automated decision tools.
+        \item Advising on cross-domain challenges as a member of Zalando's Principal Applied Science community.
+        \item Mentoring Senior Applied Scientists in Econometrics, Forecasting, and Optimization.
+    \end{itemize}
+	}
 
 \jobentry
-{Aug 2021, from Jan 2019} % Duration
-	{} % FT/PT (full time or part time)
-	{CPB Netherlands Bureau for Economic Policy Analysis} % Employer
-	{Researcher (Data Science \& Financial Markets)} % Job title
-    {\vspace{-2em} \begin{itemize}[noitemsep]
-  \item Experimented with and disseminated data science methods such as Double Machine Learning and multiple-hypothesis correction through blog posts, seminars, and applied research projects.
-\end{itemize}
- }
+	{Jul 2023 -- Dec 2025}
+	{}
+	{Zalando SE (Lounge)}
+	{Senior Applied Scientist}
+	{
+	\begin{itemize}
+        \item Developed an opportunity cost model from inception to production; currently a core component of the pricing algorithm.
+        \item Provided economic steering for the Pricing Algorithm team and mentored staff on causal methodology.
+        \item Built and maintained the internal Python toolbox for the Economics department.
+    \end{itemize}
+	}
 
-\medskip % Extra vertical whitespace before the next section
+\jobentry
+	{Sep 2021 -- Jul 2023}
+	{}
+	{Zalando SE}
+	{Applied Scientist}
+	{
+	\begin{itemize}
+        \item Developed a macroeconomic forecasting model used for strategic planning rounds and executive-level outlooks.
+        \item Estimated the effect of cancellations on customers using propensity score matching.
+    \end{itemize}
+	}
+
+\jobentry
+    {Jan 2019 -- Aug 2021}
+	{}
+	{CPB Netherlands Bureau for Economic Policy Analysis}
+	{Researcher (Data Science \& Financial Markets)}
+    {
+	\begin{itemize}
+        \item Spearheaded the adoption of modern methods like Double Machine Learning and multiple-hypothesis correction in policy research.
+    \end{itemize}
+	}
+
+\switchcolumn %--------------------------------------------------------------------------
 
 %----------------------------------------------------------------------------------------
-
-\switchcolumn % Switch to the second (right) column
-
-%----------------------------------------------------------------------------------------
-%	COLORED CONTACT DETAILS BOX
+%	CONTACT & PROFILE
 %----------------------------------------------------------------------------------------
 
-\parbox[top][0.11\textheight][c]{\linewidth}{ % Box to hold the colored box; change the fixed height as needed to match the box to the left
-	\colorbox{shade}{ % Create colored box and specify background color
+\parbox[top][0.11\textheight][c]{\linewidth}{
+	\colorbox{shade}{
 		\begin{supertabular}{@{\hspace{3pt}} p{0.05\linewidth} | p{0.775\linewidth}}
-
             \raisebox{-1pt}{\faEnvelope} &\href{mailto:clemens.mb.fiedler@gmail.com}{clemens.mb.fiedler@gmail.com}\\
-		  \raisebox{-1pt}{\faPhone} & +49 1516 8433406 \\ % Phone number
+		    \raisebox{-1pt}{\faPhone} & +49 1516 8433406 \\
             \raisebox{-1pt}{\faGlobe} & \href{https://clemensfiedler.com/}{clemensfiedler.com}\\
-            \raisebox{-1pt}{\faLinkedinSquare} &\href{https://www.linkedin.com/in/clemensfiedler/}{linkedin.com/in/clemensfiedler}\\
-            % \raisebox{-1pt}{\faGithub} & \href{https://github.com/clemensfiedler}{github.com/clemensfiedler}\\
-            \raisebox{-1pt}{\faFlag} & Austrian (EU)\\
+            \raisebox{-1pt}{\faLinkedinSquare} &\href{https://www.linkedin.com/in/clemensfiedler/}{in/clemensfiedler}\\
+            \raisebox{-1pt}{\faFlag} & Austrian (EU)
 		\end{supertabular}
 	}
-	\vfill % Push content to the top of the box
+	\vfill
 }
 
 \section{Profile}
-
-Principal Applied Scientist at Zalando, setting technical direction for \textbf{pricing} and \textbf{experimentation} at Lounge by Zalando. Background in \textbf{economics} (Ph.D.), \textbf{econometrics}, \textbf{causal inference}, and \textbf{forecasting}. Experienced in collaborating with product and commercial leaders to translate economic theory into pragmatic, high-impact models adopted across teams.
+Principal Applied Scientist specializing in the intersection of \textbf{Causal Inference}, \textbf{Pricing Optimization}, and \textbf{Econometrics}. Expert at translating complex economic theory into production-ready models that drive commercial KPIs. PhD-level background in Microeconomic Theory.
 
 \section{Education}
 
-% Each qualification entry is added with a \qualificationentry command. Below is an empty one to use as a template:
-
-%\qualificationentry
-%	{} % Duration
-%	{} % Degree
-%	{} % Honors, achievements or distinctions (e.g. first class honors)
-%	{} % Department
-%	{} % Institution
-
-% All 5 parameters must be supplied but any can be empty if you don't need them
-
-%------------------------------------------------
-
-\begin{supertabular}{r l} % Start a table with two columns, the table will ensure everything is aligned
-
-	%------------------------------------------------
+\begin{supertabular}{r l}
+	\qualificationentry
+		{2015 -- 2020}
+		{Ph.D. in Economics}
+		{Tilburg University}
+		{Competition Policy \& IO Theory}
+		{}
 
 	\qualificationentry
-		{2015 -- 2020} % Duration
-		{Ph.D. in Economics} % Degree
-		{} % Honors, achievements or distinctions (e.g. first class honors)
-		{Competition Policy, IO Theory, and SSOs} % Department
-		{Tilburg University} % Institution
-
-	%------------------------------------------------
+		{2013 -- 2015}
+		{M.Sc. Research Master}
+		{Tilburg University}
+		{Econometrics (Cum Laude)}
+		{}
 
 	\qualificationentry
-		{2013 -- 2015} % Duration
-		{M.Sc. (Research Master) in Economics} % Degree
-		{Cum Laude} % Honors, achievements or distinctions (e.g. first class honors)
-		{Microeconomic Theory \& Econometrics} % Department
-		{Tilburg University} % Institution
-
-	%------------------------------------------------
-
- 	\qualificationentry
-		{2011 -- 2013} % Duration
-		{Master of Science} % Degree
-		{With Distinction} % Honors, achievements or distinctions (e.g. first class honors)
-		{Economics} % Department
-		{Vienna University of Business and Economics} % Institution
-
-	%------------------------------------------------
-
-
+		{2011 -- 2013}
+		{M.Sc. Economics}
+		{Vienna University of Business and Economics}
+		{With Distinction}
+		{}
 \end{supertabular}
 
 %----------------------------------------------------------------------------------------
-%	COMPUTER SKILLS
+%	SKILLS
 %----------------------------------------------------------------------------------------
 
 \section{Skills}
 
-\subsection{\textbf{Methods}}
-
-\begin{itemize}[noitemsep]
-  \item Microeconomics (modeling, game theory, dynamic decision making).
-  \item Machine Learning (Catboost, Lasso, KNN).
-  \item Causal inference (Diff-in-Diff, RDD, PSM, DML).
+\subsection{Causal Inference \& Modeling}
+\begin{itemize}
+  \item \textbf{Econometrics:} DML, Diff-in-Diff, RDD, PSM.
+  \item \textbf{Economics:} Game Theory, Industrial Org.
+  \item \textbf{ML:} Catboost, Lasso, Forecasting, Optimization.
 \end{itemize}
 
-
-\subsection{\textbf{Tech Stack}}
-
-\begin{itemize}[noitemsep]
-  \item Python, Spark, R, Stata, SQL, DBT
-  \item Databricks, Git, AWS-S3, Docker, Airflow, CI/CD
+\subsection{Engineering \& Tech}
+\begin{itemize}
+  \item \textbf{Code:} Python, SQL, R, Spark, Stata, DBT.
+  \item \textbf{Platform:} Databricks, AWS, Docker, Airflow.
+  \item \textbf{DevOps:} Git, CI/CD, Unit Testing.
 \end{itemize}
 
-\subsection{\textbf{Languages}}
-
-\begin{itemize}[noitemsep]
-  \item English (fluent)
-  \item German (native)
-  \item Dutch (conversational)
+\subsection{Languages}
+\begin{itemize}
+  \item English (Fluent), German (Native), Dutch (Conv.)
 \end{itemize}
 
-
-%----------------------------------------------------------------------------------------
-%	COMMUNICATION SKILLS
-%----------------------------------------------------------------------------------------
-
-
-
-\end{paracol} % End two-column mode
-
-%----------------------------------------------------------------------------------------
-
+\end{paracol}
 \end{document}
